@@ -39,14 +39,6 @@ export default function LoginPage() {
     {},
   );
 
-  // Fungsi Autofill
-  const handleAutoFill = (demoEmail: string) => {
-    setEmail(demoEmail);
-    setPassword(demoPassword);
-    setErrors({});
-    toast.info(`Data ${demoEmail} otomatis diisi.`);
-  };
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsLoading(true);
@@ -194,46 +186,6 @@ export default function LoginPage() {
               </form>
             </CardContent>
           </Card>
-
-          {/* Akses Cepat / Demo Users */}
-          <div className="pt-2 border-t border-slate-200">
-            <p className="text-[11px] text-center text-slate-500 mb-2">
-              Akses Cepat (Password:{" "}
-              <strong className="font-mono text-slate-700 bg-slate-100 px-1 rounded">
-                {demoPassword}
-              </strong>
-              )
-            </p>
-
-            {/* Grid dibuat lebih padat */}
-            <div className="grid gap-1.5">
-              {demoUsers.map((user) => (
-                <button
-                  key={user.email}
-                  type="button"
-                  onClick={() => handleAutoFill(user.email)}
-                  className="flex items-center justify-between px-3 py-2 bg-white border border-slate-200 rounded-md hover:border-indigo-500 hover:bg-indigo-50 transition-colors text-left group"
-                >
-                  <div className="flex items-center gap-2">
-                    <div className="text-slate-400 group-hover:text-indigo-600 transition-colors">
-                      {user.icon}
-                    </div>
-                    <div>
-                      <p className="text-[13px] font-medium text-slate-900 group-hover:text-indigo-900 leading-tight">
-                        {user.role}
-                      </p>
-                      <p className="text-[11px] text-slate-500 leading-tight">
-                        {user.email}
-                      </p>
-                    </div>
-                  </div>
-                  <span className="text-[10px] font-medium text-indigo-600 opacity-0 group-hover:opacity-100 transition-opacity">
-                    Gunakan
-                  </span>
-                </button>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </div>
