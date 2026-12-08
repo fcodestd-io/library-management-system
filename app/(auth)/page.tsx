@@ -39,26 +39,6 @@ export default function LoginPage() {
     {},
   );
 
-  // Data Demo Users
-  const demoUsers = [
-    {
-      role: "Owner",
-      email: "owner@arunika.com",
-      icon: <ShieldCheck className="w-4 h-4" />,
-    },
-    {
-      role: "Petugas 1",
-      email: "petugas1@arunika.com",
-      icon: <UserCog className="w-4 h-4" />,
-    },
-    {
-      role: "Petugas 2",
-      email: "petugas2@arunika.com",
-      icon: <Users className="w-4 h-4" />,
-    },
-  ];
-  const demoPassword = "password123";
-
   // Fungsi Autofill
   const handleAutoFill = (demoEmail: string) => {
     setEmail(demoEmail);
