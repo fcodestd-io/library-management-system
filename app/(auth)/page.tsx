@@ -101,6 +101,10 @@ export default function LoginPage() {
             operasional harian.
           </p>
         </div>
+
+        <div className="text-xs text-slate-500">
+        
+        </div>
       </div>
 
       {/* BAGIAN KANAN: Form Login */}
