@@ -101,10 +101,6 @@ export default function LoginPage() {
             operasional harian.
           </p>
         </div>
-
-        <div className="text-xs text-slate-500">
-          &copy; {new Date().getFullYear()} FadCode Portfolio Project.
-        </div>
       </div>
 
       {/* BAGIAN KANAN: Form Login */}
